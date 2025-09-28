@@ -1,7 +1,7 @@
 import { useState } from "react";
+import { FlatList, StyleSheet, Text, View } from "react-native";
 import { Formulario } from "../components/formulario";
 import { Tarefa } from "../components/tarefa";
-import { FlatList, View, Text, StyleSheet } from "react-native";
 type Task = {
   id: number;
   text: string;
